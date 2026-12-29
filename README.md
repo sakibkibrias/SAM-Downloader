@@ -37,6 +37,18 @@ Design previews of every page (the app's approved UI design):
 - **Notifications** — live percent, MB, speed and time while downloading
 - **Wi-Fi / mobile data** — choose which network downloads may use
 - Apple-style light design, smooth iOS-like animations
+- **Share popup** — share from any social app and pick format/quality in a
+  popup over that app; the download runs in the background
+- **Day / Night knob** in Settings, **Winter snow mode** on Home
+  (swipe the title or shake the phone to drop the snow)
+- **QR scan** button and **custom link tiles** with the site's own logo
+- Exact free + used storage shown in Settings
+
+## 🆕 Version 2.1
+
+Settings alignment rebuilt, Day/Night knob, Winter snow mode, QR button,
+custom link tiles (Telegram included), share popup over social apps,
+exact storage display, new app icon.
 
 ## Notes
 
