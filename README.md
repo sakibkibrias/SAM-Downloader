@@ -22,7 +22,18 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 2.8
+## ✨ What's new in 2.9
+
+- In-app browser fixed: YouTube, Facebook, Instagram, TikTok, X, Google
+  and Telegram pages load again — the ad blocker no longer blocks whole
+  platform domains by mistake
+- No more ghost/double text when scrolling Settings or switching pages
+- "Device fingerprint" label shows in full, value underneath
+- Account pages are proper sub-pages; Logout really logs out and the
+  row flips to "Not logged in" immediately
+- Light splash screen on launch
+
+## Version 2.8
 
 - VPN connect fixed: configs missing the optional tls-crypt block no
   longer fail with a raw parser error; a bad server automatically
