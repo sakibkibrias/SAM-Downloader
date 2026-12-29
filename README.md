@@ -22,7 +22,15 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 2.3
+## ✨ What's new in 2.4
+
+- Home grid: Google, Telegram and Add link now always visible on screen
+- Gentle medium snowfall, snow blended thinly on the title letters,
+  small snow toggle, QR button matches Night theme
+- Library search dark in Night mode, cleaner Settings scrolling
+- VPN servers: 15-second timeout with Retry, saved servers shown offline
+
+## Version 2.3
 
 - Snow gyro: tilt the phone and title snow slides/falls that way; shake sheds it down
 - VPN loading is inline only (no popups), with retry on failure
