@@ -22,7 +22,12 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 2.5
+## ✨ What's new in 2.6
+
+- Snow toggle now truly pinned to the extreme right on every Android
+  screen size (root-cause layout fix), QR below it right-aligned
+
+## Version 2.5
 
 - VPN locations show instantly (bundled server list, works offline),
   then refresh in the background with automatic fallback
