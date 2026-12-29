@@ -22,7 +22,15 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 3.0
+## ✨ What's new in 3.1
+
+- Instagram downloads work **without login**: direct anonymous routes
+  first, then an embed-fixer fallback to the real Instagram CDN video.
+  No Instagram login anywhere in the app; old stored sessions are cleared
+- Downloads list now shows the actual video thumbnail, with a small
+  platform icon badge in its corner — no more big platform logo
+
+## Version 3.0
 
 - Simpler: only Home and Settings tabs — Downloads now live on Home
   where Platforms used to be; Library, Account and Privacy & Browser
