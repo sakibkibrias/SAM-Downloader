@@ -22,7 +22,13 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 2.4
+## ✨ What's new in 2.5
+
+- VPN locations show instantly (bundled server list, works offline),
+  then refresh in the background with automatic fallback
+- Snow toggle pinned to the extreme right of the Home header, QR below it
+
+## Version 2.4
 
 - Home grid: Google, Telegram and Add link now always visible on screen
 - Gentle medium snowfall, snow blended thinly on the title letters,
