@@ -43,8 +43,21 @@ Design previews of every page (the app's approved UI design):
   (swipe the title or shake the phone to drop the snow)
 - **QR scan** button and **custom link tiles** with the site's own logo
 - Exact free + used storage shown in Settings
+- **Privacy & Browser** — ad blocker (EasyList + EasyPrivacy, inside the
+  app's browser), VPN (choose a country, OpenVPN), device fingerprint
+  (148 Android / iPhone / Windows / Mac / Tablet profiles + your own
+  custom profiles) and incognito mode
 
-## 🆕 Version 2.1
+## 🆕 Version 2.2
+
+New **Privacy & Browser** section in Settings: ad blocker for the in-app
+browser (EasyList + EasyPrivacy filter lists), VPN with country choice
+(VPN Gate servers, OpenVPN engine), device fingerprint with 148 profiles
+(Android, iPhone, Windows, Mac, Tablet) plus custom profiles, and
+incognito mode. Settings choices now open as clean Apple-style sub-pages
+instead of popups, with Library/download timer and toggle fixes.
+
+## Version 2.1
 
 Settings alignment rebuilt, Day/Night knob, Winter snow mode, QR button,
 custom link tiles (Telegram included), share popup over social apps,
@@ -57,3 +70,7 @@ exact storage display, new app icon.
   can be fetched.
 - Speed depends on your internet line and the platform's server; the app
   itself sets no speed limit.
+
+---
+
+© 2026 SAM Downloader / Sami. All rights reserved.
