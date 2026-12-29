@@ -22,7 +22,20 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 2.6
+## ✨ What's new in 2.8
+
+- VPN connect fixed: configs missing the optional tls-crypt block no
+  longer fail with a raw parser error; a bad server automatically
+  falls through to the next server for the same country
+- Apple-smooth page switching: tab pages fade gently (no abrupt jump,
+  no left/right slide); sub-pages slide in from the right and slide
+  back out to the right with the back button
+
+## Version 2.7
+
+- Page transitions cleaned up (slide removed from tab switching)
+
+## Version 2.6
 
 - Snow toggle now truly pinned to the extreme right on every Android
   screen size (root-cause layout fix), QR below it right-aligned
