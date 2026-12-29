@@ -22,7 +22,18 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 2.9
+## ✨ What's new in 3.0
+
+- Simpler: only Home and Settings tabs — Downloads now live on Home
+  where Platforms used to be; Library, Account and Privacy & Browser
+  sections removed
+- Settings profile: big round photo + name + Edit profile; scrolling
+  smoothly collapses it into a small pinned card, scrolling back to
+  the top expands it again. Photo/name saved only on your phone
+- Snow on the SAM Downloader title kept, smooth Apple-style animation
+  everywhere
+
+## Version 2.9
 
 - In-app browser fixed: YouTube, Facebook, Instagram, TikTok, X, Google
   and Telegram pages load again — the ad blocker no longer blocks whole
