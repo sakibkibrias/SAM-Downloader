@@ -22,7 +22,18 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 3.1
+## ✨ What's new in 3.2
+
+- Facebook video download fixed: video/reel/share links never return
+  thumbnail-only anymore — routes race in parallel (reel route first),
+  share and fb.watch links resolve to the real video, and the Video
+  option with qualities shows again
+- Share popup is instant: sharing from Facebook (or any app) shows the
+  sheet immediately with a skeleton, options fill in fast, download
+  runs in the background while you stay in the app
+- Faster extraction: gzip pages and shorter per-route timeouts
+
+## Version 3.1
 
 - Instagram downloads work **without login**: direct anonymous routes
   first, then an embed-fixer fallback to the real Instagram CDN video.
