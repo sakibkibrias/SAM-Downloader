@@ -22,7 +22,18 @@ Design previews of every page (the app's approved UI design):
 |---|---|---|
 | ![Library](images/library.webp) | ![Settings](images/settings.webp) | ![Notifications](images/notifications.webp) |
 
-## ✨ What's new in 3.2
+## ✨ What's new in 3.3
+
+- Turbo connections raised from 50 to **100**
+- Customize connections in Settings → Download → Connections: type any
+  value from 1 to 100, use − / + to move 5 at a time, use the slider,
+  or tap a quick value (15, 21, 32, 59, 100)
+- Progress line segments adapt to your chosen connection count
+  (100 tiny segments, 32 segments, and so on)
+- More connections is not always faster — server, range support and
+  your network decide; small files use fewer parts automatically
+
+## Version 3.2
 
 - Facebook video download fixed: video/reel/share links never return
   thumbnail-only anymore — routes race in parallel (reel route first),
